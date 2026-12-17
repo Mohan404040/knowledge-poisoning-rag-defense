@@ -8,7 +8,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&size=19&duration=3400&pause=1000&color=2F81F7&center=true&vCenter=true&width=730&lines=Trustworthy%20AI%20%2B%20Cybersecurity;RAG%20Poisoning%20and%20Action%20Graph%20Defences)](https://git.io/typing-svg)
 
-[GitHub](https://github.com/Mohan404040) · [LinkedIn](https://www.linkedin.com/in/mohan077/) · [Portfolio](https://mohan-v-s-aiml-portfolio.lovable.app/)
+[GitHub](https://github.com/Mohan404040) · [LinkedIn](https://www.linkedin.com/in/mohan077/)
 
 </div>
 
@@ -39,4 +39,4 @@ The later cybersecurity RAG study examined **80 CVEs and 880 documents across fo
 ## Credit and status
 **Mohan V S** · AI & Robotics, Dayananda Sagar University. Collaborative research; retain the manuscript's official co-author list when citing it. Publication status and final results should be checked against the corresponding manuscript version.
 
-[GitHub](https://github.com/Mohan404040) · [LinkedIn](https://www.linkedin.com/in/mohan077/) · [Portfolio](https://mohan-v-s-aiml-portfolio.lovable.app/)
+[GitHub](https://github.com/Mohan404040) · [LinkedIn](https://www.linkedin.com/in/mohan077/)
