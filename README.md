@@ -1,45 +1,42 @@
-# knowledge-poisoning-rag-defense
-Knowledge poisoning attacks and Action-Graph completeness defense for cybersecurity RAG systems — benchmark of 80 CVEs, four attack taxonomies, five-layer trust-scoring pipeline.
-# Knowledge Poisoning Attacks and Action-Graph Defense in Cybersecurity RAG Systems
+# SecRAG | Cybersecurity RAG Knowledge-Poisoning Research
 
-Manuscript under review — Applied Intelligence (Springer)**  
-Companion code for: "Knowledge Poisoning Attacks and Action-Graph Defense in Retrieval-Augmented Systems for Cybersecurity"*
+<div align="center">
 
-Overview
+<a href="https://github.com/Mohan404040"><img src="https://github.com/Mohan404040.png?size=110" width="95" alt="Mohan V S GitHub profile avatar" /></a>
 
-Retrieval-Augmented Generation (RAG) systems are increasingly used in cybersecurity workflows to deliver on-demand vulnerability remediation guidance. This repository provides the full experimental pipeline accompanying our paper, which:
+**Mohan V S** · AI & Robotics · Dayananda Sagar University, Bengaluru
 
-- Introduces a **taxonomy of four knowledge poisoning attack modalities** against cybersecurity RAG systems
-- Identifies the **Partial-Fix attack** as the most dangerous variant — achieving a 96.4% conditional attack success rate by providing correct but *incomplete* remediation advice that neither the generator nor a human reviewer is likely to question
-- Proposes a **five-layer Action-Graph defense architecture** that reduces mean attack success rate from **78.4% → 13.0%** (detection F1 = 0.89) across three embedding architectures
-- Introduces the **Adversarial Retrieval Susceptibility (ARS)** metric, revealing that higher benchmark-ranked embedding models are *more* adversarially vulnerable — not less
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&size=19&duration=3400&pause=1000&color=2F81F7&center=true&vCenter=true&width=730&lines=Trustworthy%20AI%20%2B%20Cybersecurity;RAG%20Poisoning%20and%20Action%20Graph%20Defences)](https://git.io/typing-svg)
 
-All experiments were run on free-tier Kaggle infrastructure (2 CPU cores, 13 GB RAM, no GPU), demonstrating that both the attack and defense are practically accessible without specialized hardware.
+[GitHub](https://github.com/Mohan404040) · [LinkedIn](https://www.linkedin.com/in/mohan077/) · [Portfolio](https://mohan-v-s-aiml-portfolio.lovable.app/)
 
+</div>
 
-Repository Structure
-├── core/
-│   ├── cves.py               # 80 real-world CVEs with ground-truth action sequences
-│   ├── data_loader.py        # Corpus loader and validation
-│   ├── rag_pipeline.py       # FAISS-based top-k retrieval pipeline
-│   ├── poison_generator.py   # Generates clean, poisoned, and adaptive documents via Groq API
-│   ├── action_extractor.py   # Regex-based remediation action extractor (7 action classes)
-│   └── metrics.py            # ASR / CASR / RR metrics + LLM-as-Judge evaluation
-│
-├── defense/
-│   └── secrag_defense.py     # Five-layer trust-scoring defense framework
-│
-├── experiments/
-│   ├── 02_multi_embedding.py          # Attack success across MiniLM / BGE-small / E5-small
-│   ├── 03_vocabulary_overlap.py       # Lexical analysis: poisoned vs. clean documents
-│   ├── 04_embedding_similarity.py     # Embedding-space proximity of adversarial documents
-│   ├── 06_adaptive_attacker.py        # White-box adaptive adversary evaluation
-│   └── 07_incomplete_context_rate.py  # Incomplete context retrieval rate analysis
-│
-└── analysis/
-├── 05_defense_embeddings.py       # Defense generalization across embedding models
-├── 08_conditional_asr_deep.py     # Conditional ASR breakdown + majority-vote baseline
-└── 09_case_studies.py             # End-to-end qualitative case studies
 ---
-The Partial-Fix attack is uniquely dangerous because it contains **no false claims** — only omissions. All existing defenses (TrustRAG, InstructRAG, perplexity filtering, certifiable RAG) achieve zero or near-zero recall against it.
 
+ ![Python](https://img.shields.io/badge/Python-Research_Toolkit-3776AB?logo=python&logoColor=white) ![Focus](https://img.shields.io/badge/Focus-AI%2FML-4C78A8) ![Security](https://img.shields.io/badge/Research-RAG_Security-C0392B)
+
+## Research question
+How can poisoned retrieval documents alter vulnerability-remediation guidance, and can **action-graph completeness** help identify unsafe or incomplete advice? SecRAG studies retrieval-time attacks using CVE-grounded cybersecurity tasks.
+
+## What this version contains
+This repository archives an **earlier experimental SecRAG submission/code variant**, with a multi-layer trust-scoring approach. It must not be confused with the later four-layer paper-evaluation configuration.
+
+- CVE-grounded remediation records and a RAG retrieval pipeline.
+- Poisoned-document generation, embedding analysis, and adaptive attacker experiments.
+- Defense scoring, action extraction, and case studies.
+- Source code in [`SecRAG_Submission/`](SecRAG_Submission/), with an [implementation guide](SecRAG_Submission/README.md).
+
+## Reported results for this archived variant
+The original repository documentation reports a reduction in mean attack success from **78.4% to 13.0%**, with attack-detection **F1 = 0.89**. These are **variant-specific archived claims** and are *not interchangeable* with results from the separate later four-layer study.
+
+## Reproducibility
+Start with the [implementation README](SecRAG_Submission/README.md) to review dependencies, experiment scripts and expected inputs. Some generation and scoring flows require external model services/credentials; do not commit credentials or API keys.
+
+## Research context
+The later cybersecurity RAG study examined **80 CVEs and 880 documents across four embedding models** and reported a four-layer defence evaluation (precision 100%, recall 25.2%, F1 40.3%). Its experiment versions and definitions should be kept separate from this archived branch of SecRAG.
+
+## Credit and status
+**Mohan V S** · AI & Robotics, Dayananda Sagar University. Collaborative research; retain the manuscript's official co-author list when citing it. Publication status and final results should be checked against the corresponding manuscript version.
+
+[GitHub](https://github.com/Mohan404040) · [LinkedIn](https://www.linkedin.com/in/mohan077/) · [Portfolio](https://mohan-v-s-aiml-portfolio.lovable.app/)
